@@ -1,0 +1,85 @@
+{
+  "@odata.context": "https://was-p.bcnet.bcb.gov.br/olinda/servico/PTAX/versao/v1/odata$metadata#_CotacaoDolarPeriodo",
+  "value": [
+    {
+      "cotacaoCompra": 5.568,
+      "cotacaoVenda": 5.5686,
+      "dataHoraCotacao": "2026-12-01 13:08:23.32688"
+    },
+    {
+      "cotacaoCompra": 5.5906,
+      "cotacaoVenda": 5.5912,
+      "dataHoraCotacao": "2026-12-02 13:03:17.77758"
+    },
+    {
+      "cotacaoCompra": 5.6059,
+      "cotacaoVenda": 5.6065,
+      "dataHoraCotacao": "2026-12-03 13:07:19.57246"
+    },
+    {
+      "cotacaoCompra": 5.6928,
+      "cotacaoVenda": 5.6934,
+      "dataHoraCotacao": "2026-12-04 13:09:23.81406"
+    },
+    {
+      "cotacaoCompra": 5.67,
+      "cotacaoVenda": 5.6706,
+      "dataHoraCotacao": "2026-12-07 13:08:17.76025"
+    },
+    {
+      "cotacaoCompra": 5.772,
+      "cotacaoVenda": 5.7726,
+      "dataHoraCotacao": "2026-12-08 13:05:25.166955"
+    },
+    {
+      "cotacaoCompra": 5.6847,
+      "cotacaoVenda": 5.6853,
+      "dataHoraCotacao": "2026-12-09 13:04:38.045005"
+    },
+    {
+      "cotacaoCompra": 5.7338,
+      "cotacaoVenda": 5.7344,
+      "dataHoraCotacao": "2026-12-10 13:06:31.34112"
+    },
+    {
+      "cotacaoCompra": 5.7401,
+      "cotacaoVenda": 5.7407,
+      "dataHoraCotacao": "2026-12-11 13:09:20.232493"
+    },
+    {
+      "cotacaoCompra": 5.768,
+      "cotacaoVenda": 5.7686,
+      "dataHoraCotacao": "2026-12-14 13:02:24.838967"
+    },
+    {
+      "cotacaoCompra": 5.7862,
+      "cotacaoVenda": 5.7868,
+      "dataHoraCotacao": "2026-12-15 13:07:31.17371"
+    },
+    {
+      "cotacaoCompra": 5.7685,
+      "cotacaoVenda": 5.7691,
+      "dataHoraCotacao": "2026-12-16 13:10:05.138644"
+    },
+    {
+      "cotacaoCompra": 5.725,
+      "cotacaoVenda": 5.7256,
+      "dataHoraCotacao": "2026-12-17 13:10:25.413193"
+    },
+    {
+      "cotacaoCompra": 5.6801,
+      "cotacaoVenda": 5.6807,
+      "dataHoraCotacao": "2026-12-18 13:04:25.465995"
+    },
+    {
+      "cotacaoCompra": 5.6753,
+      "cotacaoVenda": 5.6759,
+      "dataHoraCotacao": "2026-12-21 13:03:25.727464"
+    },
+    {
+      "cotacaoCompra": 5.6629,
+      "cotacaoVenda": 5.6635,
+      "dataHoraCotacao": "2026-12-22 13:11:21.128598"
+    }
+  ]
+}
